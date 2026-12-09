@@ -1,0 +1,57 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: R2
+TIPO: ROUTER
+==================================================
+
+1. OBJETIVO
+
+R2 participa en el enrutamiento de la red
+corporativa y proporciona redundancia mediante
+el protocolo HSRP.
+
+2. IDENTIFICACION
+
+hostname R2
+
+3. MENSAJE DE ADVERTENCIA
+
+banner motd #ACCESO RESTRINGIDO - Arianna Clarisse Rodriguez Melendez - Matricula 2026-0518#
+
+4. INTERFAZ HACIA SW2
+
+GigabitEthernet0/1
+
+5. REDUNDANCIA HSRP
+
+Subinterfaz GigabitEthernet0/1.300:
+Direccion IP: 5.18.64.3
+Gateway virtual: 5.18.64.1
+Prioridad: 110
+
+Subinterfaz GigabitEthernet0/1.500:
+Direccion IP: 5.18.75.35
+Gateway virtual: 5.18.75.33
+Prioridad: 110
+
+Se habilito HSRP version 2 y la funcion
+preempt en ambas subinterfaces.
+
+6. EXPLICACION
+
+Se configuró R2 para participar en la
+redundancia de las VLAN 300 y 500.
+Se estableció una prioridad superior a la
+de R1 para que R2 sea el router activo
+preferido.
+
+7. ESTADO
+
+Configuracion parcial. Pendiente completar
+y documentar el enrutamiento y las pruebas
+de conectividad.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
