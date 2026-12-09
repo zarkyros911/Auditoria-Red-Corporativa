@@ -1,0 +1,30 @@
+AUDITORÍA DE CONFIGURACIÓN – SMC1
+
+Dispositivo: SMC1  
+Tipo: Switch multicapa
+
+DESCRIPCIÓN:
+SMC1 funciona como dispositivo de capa 3 dentro de la red corporativa. Se encarga de la comunicación entre las VLAN mediante enrutamiento inter-VLAN.
+
+CONFIGURACIÓN REALIZADA:
+- Creación de las VLAN:
+  - VLAN 2: Servidores.
+  - VLAN 3: Empleados.
+  - VLAN 4: Finanzas.
+  - VLAN 5: TI.
+  - VLAN 6: WiFi.
+  - VLAN 7: Nativa.
+- Asignación de puertos de acceso:
+  - Fa0/1–Fa0/3: VLAN 2.
+  - Fa0/4–Fa0/8: VLAN 3.
+  - Fa0/9–Fa0/11: VLAN 4.
+  - Fa0/12–Fa0/13: VLAN 5.
+  - Fa0/14–Fa0/18: VLAN 6.
+- Habilitación del enrutamiento mediante el comando ip routing.
+- Configuración de interfaces VLAN (SVI) para el enrutamiento entre redes.
+
+VERIFICACIÓN:
+Se pueden utilizar los comandos show vlan brief, show ip interface brief y show ip route para revisar la configuración.
+
+OBSERVACIÓN:
+Las interfaces y direcciones IP deben coincidir con la configuración aplicada en Packet Tracer.
