@@ -1,0 +1,64 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: R3-DHCP
+TIPO: ROUTER / SERVIDOR DHCP
+==================================================
+
+1. OBJETIVO
+
+R3-DHCP tiene como funcion centralizar
+la asignacion automatica de direcciones
+IPv4 para las redes de la infraestructura.
+
+2. SERVICIO DHCP
+
+Comando utilizado:
+
+service dhcp
+
+3. DIRECCIONAMIENTO DHCP
+
+POOL VLAN 300
+
+ip dhcp pool VLAN300
+network 5.18.64.0 255.255.248.0
+default-router 5.18.64.1
+
+POOL VLAN 500
+
+ip dhcp pool VLAN500
+network 5.18.75.32 255.255.255.224
+default-router 5.18.75.33
+
+4. DIRECCIONES EXCLUIDAS
+
+ip dhcp excluded-address 5.18.64.1 5.18.64.3
+ip dhcp excluded-address 5.18.75.33 5.18.75.35
+
+5. CONECTIVIDAD
+
+Se identifico mediante CDP una conexion
+entre R3-DHCP y el switch multicapa SMC1,
+utilizando FastEthernet0/1/0.
+
+El puerto identificado funciona como
+puerto de capa 2.
+
+6. EXPLICACION
+
+Se preparo el servicio DHCP y se definieron
+dos pools para las VLAN 300 y 500.
+Se reservaron las direcciones destinadas
+a los gateways virtuales y routers.
+
+7. ESTADO
+
+Servicio y pools DHCP configurados en la
+sesion de trabajo. La conectividad entre
+los enlaces y la entrega efectiva de
+direcciones quedan pendientes de validacion.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
