@@ -1,0 +1,22 @@
+AUDITORÍA DE CONFIGURACIÓN – SWM1
+
+Dispositivo: SWM1  
+Tipo: Switch de acceso
+
+DESCRIPCIÓN:
+SWM1 forma parte de la infraestructura de acceso de la red corporativa y permite conectar los dispositivos finales.
+
+CONFIGURACIÓN REALIZADA:
+- Configuración de seguridad de puertos (Port Security) en las interfaces Fa0/1 a Fa0/18.
+- Límite de dos direcciones MAC por puerto.
+- Configuración de la acción de seguridad para bloquear el puerto cuando se detecte una violación.
+- Aplicación de medidas de protección en los puertos de acceso.
+
+VERIFICACIÓN:
+Se pueden utilizar los comandos:
+- show port-security
+- show port-security interface
+- show running-config
+
+OBSERVACIÓN:
+La configuración documentada corresponde a las medidas de seguridad trabajadas en las interfaces de acceso.
