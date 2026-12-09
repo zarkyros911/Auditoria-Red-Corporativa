@@ -1,0 +1,65 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: SW2
+TIPO: SWITCH DE CAPA 2
+==================================================
+
+1. OBJETIVO
+
+SW2 proporciona conectividad a los dispositivos
+de la red y participa en la redundancia de capa 2
+mediante el protocolo Spanning Tree Protocol.
+
+2. SPANNING TREE PROTOCOL (STP)
+
+VLAN configuradas como puente raiz:
+
+VLAN 300 - Docentes y Estudiantes
+VLAN 500 - Academicos
+VLAN 999 - Administracion y VLAN nativa
+
+Comandos aplicados:
+
+spanning-tree vlan 300 root primary
+spanning-tree vlan 500 root primary
+spanning-tree vlan 999 root primary
+
+3. ETHERCHANNEL
+
+SW2 participa en el grupo EtherChannel 1
+con SW1 mediante el protocolo LACP.
+
+Interfaces utilizadas:
+FastEthernet0/23
+FastEthernet0/24
+
+4. ENLACE TRONCAL HACIA R2
+
+Interfaz:
+FastEthernet0/2
+
+Configuracion aplicada:
+
+switchport mode trunk
+switchport trunk native vlan 7
+switchport trunk allowed vlan 7,300,500,999
+
+5. EXPLICACION DEL PROCEDIMIENTO
+
+Se establecio SW2 como puente raiz para las
+VLAN 300, 500 y 999, con el objetivo de
+organizar la topologia y evitar bucles de capa 2.
+
+Tambien se preparo el enlace troncal hacia R2
+para transportar el trafico de las VLAN indicadas.
+
+6. ESTADO
+
+Configuraciones realizadas durante la practica.
+La convergencia de STP y el funcionamiento
+de los enlaces quedan pendientes de validacion.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
