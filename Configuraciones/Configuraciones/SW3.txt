@@ -1,0 +1,16 @@
+AUDITORÍA DE CONFIGURACIÓN – SW3
+
+Dispositivo: SW3  
+Tipo: Switch de acceso
+
+DESCRIPCIÓN:
+SW3 forma parte de la infraestructura de la red corporativa. Su función es proporcionar conectividad dentro de la topología y enlazarse con el switch multicapa SMC1.
+
+CONFIGURACIÓN:
+La configuración específica de interfaces, VLAN, enlaces troncales y EtherChannel debe corresponder con los comandos realmente aplicados al dispositivo.
+
+VERIFICACIÓN:
+La configuración debe comprobarse mediante los comandos show running-config, show vlan brief y show interfaces trunk.
+
+OBSERVACIÓN:
+Este documento registra la función del dispositivo. No se consideran verificadas configuraciones que no hayan sido aplicadas y comprobadas.
