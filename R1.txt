@@ -1,0 +1,37 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: R1
+TIPO: ROUTER
+==================================================
+
+1. OBJETIVO
+Descripción de la función del dispositivo dentro
+de la topología de red.
+
+2. CONFIGURACIÓN REALIZADA
+
+[Identificación del dispositivo]
+Comandos utilizados:
+- hostname
+- banner motd
+
+[Direccionamiento IP]
+Comandos utilizados:
+- interface
+- ip address
+- no shutdown
+
+[Enrutamiento y redundancia]
+Documentar únicamente los comandos realmente aplicados.
+
+3. EXPLICACIÓN DEL PROCEDIMIENTO
+Explicar qué se configuró y por qué se realizó.
+
+4. ESTADO DE CONFIGURACIÓN
+Indicar qué funciones quedaron configuradas,
+cuáles parcialmente configuradas y cuáles pendientes.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
