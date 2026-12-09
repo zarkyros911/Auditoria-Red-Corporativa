@@ -1,0 +1,50 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: SW1
+TIPO: SWITCH DE CAPA 2
+==================================================
+
+1. OBJETIVO
+
+SW1 proporciona conectividad a los dispositivos
+de la red y participa en la agregacion de enlaces
+con el switch SW2.
+
+2. CONFIGURACION DE ETHERCHANNEL
+
+Protocolo utilizado: LACP
+Grupo de agregacion: 1
+Interfaces utilizadas:
+FastEthernet0/23
+FastEthernet0/24
+
+Comandos aplicados:
+
+interface range FastEthernet0/23-24
+switchport mode trunk
+channel-group 1 mode active
+
+interface Port-channel1
+switchport mode trunk
+
+3. EXPLICACION DEL PROCEDIMIENTO
+
+Se configuraron dos enlaces fisicos para trabajar
+como un unico enlace logico mediante EtherChannel.
+
+Se utilizo LACP en modo active para negociar
+automaticamente la agregacion de los enlaces.
+
+El Port-channel permite transportar trafico
+de diferentes VLAN mediante un enlace troncal.
+
+4. ESTADO
+
+Configuracion realizada durante la practica.
+La operacion efectiva del EtherChannel queda
+pendiente de comprobacion final.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
