@@ -1,0 +1,58 @@
+
+==================================================
+AUDITORIA DE RED CORPORATIVA
+DISPOSITIVO: R1
+TIPO: ROUTER
+==================================================
+
+1. OBJETIVO
+
+R1 participa en el enrutamiento de la red
+corporativa y en el mecanismo de redundancia
+HSRP para las VLAN 300 y 500.
+
+2. IDENTIFICACION DEL DISPOSITIVO
+
+hostname R1
+
+3. MENSAJE DE ADVERTENCIA
+
+banner motd #ACCESO RESTRINGIDO - Arianna Clarisse Rodriguez Melendez - Matricula 2026-0518#
+
+4. DIRECCIONAMIENTO IP
+
+Interfaz GigabitEthernet0/0:
+Direccion IP: 5.18.75.102
+Mascara: 255.255.255.252
+
+5. REDUNDANCIA HSRP
+
+Subinterfaz GigabitEthernet0/1.300:
+Direccion IP: 5.18.64.2
+Gateway virtual: 5.18.64.1
+Prioridad: 90
+
+Subinterfaz GigabitEthernet0/1.500:
+Direccion IP: 5.18.75.34
+Gateway virtual: 5.18.75.33
+Prioridad: 90
+
+6. EXPLICACION
+
+Se configuró la identificación del router,
+su mensaje de advertencia, el direccionamiento
+de su enlace hacia R3-DHCP y las subinterfaces
+asociadas a las VLAN 300 y 500.
+
+También se inició la configuración de HSRP
+para proporcionar redundancia de gateway.
+
+7. ESTADO
+
+Configuración parcial. Quedan pendientes
+otras funciones de enrutamiento y pruebas
+de conectividad.
+
+==================================================
+FIN DEL DOCUMENTO
+==================================================
